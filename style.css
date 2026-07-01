@@ -1,0 +1,247 @@
+* {
+  padding: 0;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+} 
+header {
+background-color: rgb(113, 151, 88);
+width: 100%;
+text-align: right;
+padding: 20px;
+}
+main {
+  margin: 5px;
+}
+header a {
+    color: rgb(6, 59, 6);
+    text-decoration: none;
+    font-size: larger;
+    letter-spacing: 5px;
+    
+}
+header nav ul li {
+    display: inline-block;
+    list-style: none;
+    color: darkgreen ;
+    margin-left: 40px;
+}
+header nav ul li a:hover {
+  color: blanchedalmond;
+  text-decoration: underline;
+}
+.hero {
+  position: relative;        /* makes it the anchor for the h1 */
+}
+.hero img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;         /* stops image stretching */
+  object-position: center;
+  opacity: 0.90;             /* image transparency, 1 = full, 0 = invisible */
+  display: block;
+}
+.hero h1 {
+  position: absolute;        /* pulls it out of normal flow */
+  top: 50%;                  /* moves it to vertical middle */
+  left: 50%;                 /* moves it to horizontal middle */
+  transform: translate(-50%, -50%);  /* perfect centering trick */
+  background-color: rgba(78, 44, 12, 0.6);  /* transparent dark box */
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+.about {
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+.about h1 {
+    letter-spacing: 5px;
+    color: rgb(225, 126, 143);
+} 
+.hero-1 {
+  position: relative;        /* makes it the anchor for the h1 */
+}
+.hero-1 img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;         /* stops image stretching */
+  object-position: center 25%;
+  opacity: 0.90;             /* image transparency, 1 = full, 0 = invisible */
+  display: block;
+}
+.hero-1 h1 {
+  position: absolute;        /* pulls it out of normal flow */
+  top: 30%;                  /* moves it to vertical middle */
+  left: 50%;                 /* moves it to horizontal middle */
+  transform: translate(-50%, -50%);  /* perfect centering trick */
+  background-color: rgba(78, 44, 12, 0.6);  /* transparent dark box */
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+.hero-details {
+  position: absolute;
+  top: 42%;                        /* sits below the h1 */
+  left: 50%;
+  transform: translateX(-50%);     /* centers horizontally */
+  background-color: rgba(78, 44, 12, 0.6);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  list-style: none;
+  white-space: nowrap;             /* stops the text wrapping oddly */
+  height: auto;
+}
+.hero-details a {
+  color: blanchedalmond;        /* normal state */
+  text-decoration: none;
+}
+
+.hero-details a:hover {
+  color: rgb(225, 126, 143);
+  text-decoration: underline;
+}
+.contact-form {
+  display: inline-block;
+  width: 100%;
+  padding: 2rem;
+}
+fieldset {
+  border: none;                /* removes the default ugly fieldset border */
+  max-width: 500px;            /* stops the form stretching too wide */
+  margin: 0 auto;              /* centers the form on the page */
+  padding: 2rem;
+  background-color: rgb(245, 240, 235);
+  border-radius: 12px;
+}
+fieldset h2 {
+  margin-bottom: 1.5rem;
+  color: rgb(78, 44, 12);
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: rgb(78, 44, 12);
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  background-color: white;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: rgb(113, 151, 88);
+}
+.form-group textarea {
+  height: 150px;
+}
+button {
+  background-color: rgb(113, 151, 88);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+button:hover {
+  background-color: rgb(78, 44, 12);
+}
+footer {
+    text-align: center;
+    background-color: rgb(207, 202, 202);
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    margin: none;
+    padding: none;
+}
+/* For Tablet or larger phone screen */
+@media (max-width: 768px) {
+
+  header a {
+    font-size: 14px;
+    letter-spacing: 2px;    /* reduce letter spacing on small screens */
+  }
+
+
+  /* HERO - reduce height on mobile */
+  .hero img,
+  .hero-1 img {
+    height: 300px;          /* shorter image on mobile */
+  }
+
+  .hero h1,
+  .hero-1 h1 {
+    font-size: 1.2rem;      /* smaller heading on mobile */
+  }
+
+  /* HERO DETAILS - this is the main fix you needed */
+  .hero-details {
+    white-space: normal;    /* allows text to wrap */
+    width: 90%;             /* stops it overflowing screen */
+    font-size: 14px;        /* smaller text on mobile */
+    padding: 0.5rem 1rem;
+  }
+
+
+  /* FOOTER */
+  footer {
+    height: auto;           /* let footer size itself on mobile */
+    padding: 15px 0;
+    line-height: normal;
+  }
+
+}
+
+/* For small Phone screen*/
+@media (max-width: 480px) {
+
+  header nav ul li {
+    margin-left: 8px;       /* even tighter on very small screens */
+  }
+
+  header a {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+
+  header nav ul li {
+    margin-left: 8px;       /* even tighter on very small screens */
+  }
+
+  header a {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .hero img
+  { height: 200;}
+
+  .hero-1 img {
+    height: 350px;          /* even shorter on very small screens */
+  }
+
+  .hero-details {
+    font-size: 11px;
+    top: 50%;
+
+}
+
+}
